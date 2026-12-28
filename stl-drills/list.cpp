@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std ;
 #include<list>
+
 void display(list<int> &lst) {
     list<int> :: iterator itr ;
     for ( itr = lst.begin() ; itr!=lst.end() ; itr++ ) {
@@ -32,7 +33,7 @@ int main () {
     list1.swap(list2) ;
     display(list1) ;
     display(list2) ;
-    
+
 
     
 
